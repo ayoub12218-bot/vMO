@@ -1,0 +1,6 @@
+{
+  "name": "KinoDzair Studio",
+  "description": "استوديو مونتاج وموشن جرافيك وتعليق صوتي ذكي بلهجات متعددة مع محرر خط زمني متقدم وتصدير مباشر.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
